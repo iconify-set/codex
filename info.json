@@ -1,0 +1,28 @@
+{
+    "prefix": "codex",
+    "name": "CodeX Icons",
+    "total": 217,
+    "author": {
+        "name": "CodeX",
+        "url": "https://github.com/davidabou/icons"
+    },
+    "license": {
+        "title": "MIT",
+        "spdx": "MIT",
+        "url": "https://github.com/davidabou/icons/blob/master/LICENSE"
+    },
+    "samples": [
+        "align-left",
+        "table-with-headings",
+        "heading",
+        "delimiter",
+        "dot-circle",
+        "plus"
+    ],
+    "category": "UI Other / Mixed Grid",
+    "tags": [
+        "Has Padding",
+        "Uses Stroke"
+    ],
+    "palette": false
+}
