@@ -61,6 +61,15 @@ enum Codex: string
     /** @see https://icones.js.org/collection/codex?icon=codex:bar-chart */
     case BarChart = 'codex:bar-chart';
 
+    /** @see https://icones.js.org/collection/codex?icon=codex:battery */
+    case Battery = 'codex:battery';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:battery-full */
+    case BatteryFull = 'codex:battery-full';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:battery-half */
+    case BatteryHalf = 'codex:battery-half';
+
     /** @see https://icones.js.org/collection/codex?icon=codex:bell */
     case Bell = 'codex:bell';
 
@@ -108,6 +117,9 @@ enum Codex: string
 
     /** @see https://icones.js.org/collection/codex?icon=codex:calendar */
     case Calendar = 'codex:calendar';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:camera */
+    case Camera = 'codex:camera';
 
     /** @see https://icones.js.org/collection/codex?icon=codex:cart */
     case Cart = 'codex:cart';
@@ -456,6 +468,9 @@ enum Codex: string
 
     /** @see https://icones.js.org/collection/codex?icon=codex:picture */
     case Picture = 'codex:picture';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:pie-chart */
+    case PieChart = 'codex:pie-chart';
 
     /** @see https://icones.js.org/collection/codex?icon=codex:pin */
     case Pin = 'codex:pin';
