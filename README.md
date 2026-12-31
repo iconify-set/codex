@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `codex` |
-| Icons | 222 |
+| Icons | 226 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [CodeX](https://github.com/davidabou/icons) |
 | License | [MIT](https://github.com/davidabou/icons/blob/master/LICENSE) (`MIT`) |

@@ -280,6 +280,9 @@ enum Codex: string
     /** @see https://icones.js.org/collection/codex?icon=codex:flag */
     case Flag = 'codex:flag';
 
+    /** @see https://icones.js.org/collection/codex?icon=codex:flame */
+    case Flame = 'codex:flame';
+
     /** @see https://icones.js.org/collection/codex?icon=codex:flask */
     case Flask = 'codex:flask';
 
@@ -294,6 +297,9 @@ enum Codex: string
 
     /** @see https://icones.js.org/collection/codex?icon=codex:git-branch */
     case GitBranch = 'codex:git-branch';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:git-pull-request */
+    case GitPullRequest = 'codex:git-pull-request';
 
     /** @see https://icones.js.org/collection/codex?icon=codex:globe */
     case Globe = 'codex:globe';
@@ -351,6 +357,9 @@ enum Codex: string
 
     /** @see https://icones.js.org/collection/codex?icon=codex:inbox */
     case Inbox = 'codex:inbox';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:indent */
+    case Indent = 'codex:indent';
 
     /** @see https://icones.js.org/collection/codex?icon=codex:info */
     case Info = 'codex:info';
@@ -660,6 +669,9 @@ enum Codex: string
 
     /** @see https://icones.js.org/collection/codex?icon=codex:video */
     case Video = 'codex:video';
+
+    /** @see https://icones.js.org/collection/codex?icon=codex:video-off */
+    case VideoOff = 'codex:video-off';
 
     /** @see https://icones.js.org/collection/codex?icon=codex:volume */
     case Volume = 'codex:volume';
